@@ -1,0 +1,6 @@
+@AbbyWeb_HostAddress = http://localhost:5020
+
+GET {{AbbyWeb_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
